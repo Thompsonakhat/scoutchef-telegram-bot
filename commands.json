@@ -1,0 +1,34 @@
+[
+  {
+    "name": "alerts",
+    "file": "src/commands/alerts.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "reset",
+    "file": "src/commands/reset.js"
+  },
+  {
+    "name": "risk",
+    "file": "src/commands/risk.js"
+  },
+  {
+    "name": "score",
+    "file": "src/commands/score.js"
+  },
+  {
+    "name": "settings",
+    "file": "src/commands/settings.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  },
+  {
+    "name": "watchlist",
+    "file": "src/commands/watchlist.js"
+  }
+]
